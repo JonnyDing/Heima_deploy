@@ -1,0 +1,9 @@
+/home/djw/Desktop/HeimaFrameWork/heima_simulator/code/build_sim/CMakeFiles/install/strip.dir
+/home/djw/Desktop/HeimaFrameWork/heima_simulator/code/build_sim/CMakeFiles/install/local.dir
+/home/djw/Desktop/HeimaFrameWork/heima_simulator/code/build_sim/CMakeFiles/edit_cache.dir
+/home/djw/Desktop/HeimaFrameWork/heima_simulator/code/build_sim/CMakeFiles/heima_sim_deploy.dir
+/home/djw/Desktop/HeimaFrameWork/heima_simulator/code/build_sim/CMakeFiles/install.dir
+/home/djw/Desktop/HeimaFrameWork/heima_simulator/code/build_sim/CMakeFiles/list_install_components.dir
+/home/djw/Desktop/HeimaFrameWork/heima_simulator/code/build_sim/CMakeFiles/rebuild_cache.dir
+/home/djw/Desktop/HeimaFrameWork/heima_simulator/code/build_sim/CMakeFiles/robot_interface.dir
+/home/djw/Desktop/HeimaFrameWork/heima_simulator/code/build_sim/CMakeFiles/onnx_wrapper.dir
